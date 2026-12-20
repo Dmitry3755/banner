@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink" width="3840" height="1280" viewBox="0 0 3840 1280" role="img" aria-label="Dmitry Korolev Software Engineer. Android Development, C++, Native Systems. Android, Native, OpenCV, Artificial Intelligence, SDL, KMP">
+  <title>Dmitry — Software Engineer</title>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="3840" height="1280" rx="50"/>
+    </clipPath>
+    <clipPath id="nameclip">
+      <rect x="1920" y="230" width="0" height="340">
+        <animate attributeName="x" values="1920;570" begin="0.3s" dur="1.7s" calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+        <animate attributeName="width" values="0;2700" begin="0.3s" dur="1.7s" calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="roleclip">
+      <rect x="1920" y="500" width="0" height="120">
+        <animate attributeName="x" values="1920;1070" begin="2s" dur="1.2s" fill="freeze"/>
+        <animate attributeName="width" values="0;1700" begin="2s" dur="1.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="taglineclip">
+      <rect x="1920" y="610" width="0" height="80">
+        <animate attributeName="x" values="1920;870" begin="3.2s" dur="1.3s" fill="freeze"/>
+        <animate attributeName="width" values="0;2100" begin="3.2s" dur="1.3s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="3840" y2="0">
+      <stop offset="0" stop-color="#020a05" stop-opacity="0.82"/>
+      <stop offset="0.42" stop-color="#020a05" stop-opacity="0.62"/>
+      <stop offset="0.64" stop-color="#020a05" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#020a05" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="vign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020a05" stop-opacity="0.55"/>
+      <stop offset="0.25" stop-color="#020a05" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#020a05" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020a05" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="grade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020a05" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#020a05" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-900" y1="0" x2="-200" y2="0">
+      <stop offset="0" stop-color="#eafff2"/>
+      <stop offset="0.42" stop-color="#eafff2"/>
+      <stop offset="0.58" stop-color="#eafff2"/>
+      <stop offset="1" stop-color="#eafff2"/>
+    </linearGradient>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020a05" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020a05" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="chipfade" gradientUnits="userSpaceOnUse" x1="590" y1="0" x2="3250" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.07" stop-color="#fff"/>
+      <stop offset="0.93" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="chipMask" maskUnits="userSpaceOnUse" x="570" y="700" width="2700" height="320">
+      <rect x="570" y="700" width="2700" height="320" fill="url(#chipfade)"/>
+    </mask>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#eafff2" stroke-opacity="0.045" stroke-width="2"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI', 'Helvetica Neue', Arial, sans-serif}
+    .m{font-family:'SFMono-Regular', Consolas, 'Courier New', monospace}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    .fd{stroke-dasharray:14 16;animation:flow2 1.4s linear infinite}
+    .blink{animation:blink 1s steps(1) infinite}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    @keyframes flow2{to{stroke-dashoffset:-30}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){.pulse,.fd,.blink{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="3840" height="1280" fill="#020a05"/>
+    <use href="#bgimg" xlink:href="#bgimg"/>
+    <rect width="3840" height="1280" fill="url(#grid)"/>
+    <rect width="3840" height="1280" fill="url(#grade)"/>
+    <rect width="3840" height="1280" fill="url(#shade)"/>
+    <rect width="3840" height="1280" fill="url(#vign)"/>
+
+    <defs>
+      <filter id="cppSoft" x="-5%" y="-5%" width="110%" height="110%">
+        <feGaussianBlur stdDeviation="0.4"/>
+      </filter>
+      <filter id="cppNeon" x="-20%" y="-40%" width="140%" height="180%">
+        <feGaussianBlur stdDeviation="6" result="b"/>
+        <feMerge>
+          <feMergeNode in="b"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <linearGradient id="cppFadeG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#000"/>
+        <stop offset="0.12" stop-color="#fff"/>
+        <stop offset="0.88" stop-color="#fff"/>
+        <stop offset="1" stop-color="#000"/>
+      </linearGradient>
+      <mask id="cppFade" maskUnits="userSpaceOnUse" x="0" y="0" width="3840" height="1280">
+        <rect x="0" y="0" width="3840" height="1280" fill="url(#cppFadeG)"/>
+      </mask>
+    </defs>
+    <style>
+  .cpp{font-family:'SFMono-Regular',Consolas,'Courier New',monospace;font-size:48px;fill:#c9d6ff;opacity:0.70}
+  .cpp-kw{fill:#ff4fd8}   /* кислотно-розовый */
+  .cpp-ty{fill:#b388ff}   /* фиолетовый */
+  .cpp-str{fill:#5ffbf1}  /* циан */
+  .cpp-num{fill:#ffd166}  /* янтарный */
+  .cpp-cm{fill:#7a7fb8;font-style:italic}
+  .cpp-fn{fill:#5ffbf1}   /* циан для функций */
+  .cpp-cursor{fill:#5ffbf1;animation:cppBlink .8s steps(1) infinite}
+  @keyframes cppBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){
+    .cpp-cursor{animation:none}
+  }
+    </style>
+
+    <g id="cpp-bg" aria-hidden="true" mask="url(#cppFade)" filter="url(#cppSoft)">
+      <g class="cpp" transform="translate(90,0)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="0 -2048" dur="16s" repeatCount="indefinite"/>
+
+          <g filter="url(#cppNeon)">
+            <text x="0" y="0">
+              <tspan class="cpp-cm">// native core — Android / SDL / OpenCV</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="128">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;opencv2/core.hpp&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="256">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;SDL2/SDL.h&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="384">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;vector&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="512">
+              <tspan class="cpp-kw">namespace</tspan>
+              <tspan class="cpp-fn">core</tspan> {
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="640">
+              <tspan class="cpp-kw">template</tspan>&lt;<tspan class="cpp-kw">typename</tspan> T&gt;</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="768">
+              <tspan class="cpp-kw">class</tspan>
+              <tspan class="cpp-ty">Pipeline</tspan> {
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="896">
+              <tspan class="cpp-kw">public</tspan>:
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1024">
+              <tspan class="cpp-kw">explicit</tspan>
+              <tspan class="cpp-fn">Pipeline</tspan>(              <tspan class="cpp-kw">int</tspan> threads = <tspan class="cpp-num">4</tspan>);
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1152">
+              <tspan class="cpp-kw">auto</tspan>
+              <tspan class="cpp-fn">process</tspan>(              <tspan class="cpp-kw">const</tspan>
+              <tspan class="cpp-ty">cv::Mat</tspan>&amp; frame) -&gt; <tspan class="cpp-ty">cv::Mat</tspan>;
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1280">
+              <tspan class="cpp-kw">void</tspan>
+              <tspan class="cpp-fn">onFrame</tspan>(              <tspan class="cpp-ty">SDL_Surface</tspan>* s) {</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1408">
+              <tspan class="cpp-kw">for</tspan> (              <tspan class="cpp-kw">auto</tspan>&amp; cb : callbacks_) cb(s);</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1536">  }</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1664">
+              <tspan class="cpp-kw">private</tspan>:
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1792">  std::vector&lt;std::function&lt;<tspan class="cpp-kw">void</tspan>(              <tspan class="cpp-ty">SDL_Surface</tspan>*)&gt;&gt; callbacks_;</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="1920">};</text>
+          </g>
+
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2048">
+              <tspan class="cpp-cm">// native core — Android / SDL / OpenCV</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2176">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;opencv2/core.hpp&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2304">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;SDL2/SDL.h&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2432">
+              <tspan class="cpp-kw">#include</tspan>
+              <tspan class="cpp-str">&lt;vector&gt;</tspan>
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2560">
+              <tspan class="cpp-kw">namespace</tspan>
+              <tspan class="cpp-fn">core</tspan> {
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2688">
+              <tspan class="cpp-kw">template</tspan>&lt;<tspan class="cpp-kw">typename</tspan> T&gt;</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2816">
+              <tspan class="cpp-kw">class</tspan>
+              <tspan class="cpp-ty">Pipeline</tspan> {
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="2944">
+              <tspan class="cpp-kw">public</tspan>:
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3072">
+              <tspan class="cpp-kw">explicit</tspan>
+              <tspan class="cpp-fn">Pipeline</tspan>(              <tspan class="cpp-kw">int</tspan> threads = <tspan class="cpp-num">4</tspan>);
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3200">
+              <tspan class="cpp-kw">auto</tspan>
+              <tspan class="cpp-fn">process</tspan>(              <tspan class="cpp-kw">const</tspan>
+              <tspan class="cpp-ty">cv::Mat</tspan>&amp; frame) -&gt; <tspan class="cpp-ty">cv::Mat</tspan>;
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3328">
+              <tspan class="cpp-kw">void</tspan>
+              <tspan class="cpp-fn">onFrame</tspan>(              <tspan class="cpp-ty">SDL_Surface</tspan>* s) {</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3456">
+              <tspan class="cpp-kw">for</tspan> (              <tspan class="cpp-kw">auto</tspan>&amp; cb : callbacks_) cb(s);</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3584">  }</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3712">
+              <tspan class="cpp-kw">private</tspan>:
+            </text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3840">  std::vector&lt;std::function&lt;<tspan class="cpp-kw">void</tspan>(              <tspan class="cpp-ty">SDL_Surface</tspan>*)&gt;&gt; callbacks_;</text>
+          </g>
+          <g filter="url(#cppNeon)">
+            <text x="0" y="3968">};</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g clip-path="url(#nameclip)">
+      <text class="t" x="1920" y="450" text-anchor="middle" font-size="252" font-weight="800" letter-spacing="14" fill="url(#shine)" filter="url(#glow)">Dmitry Korolev
+        <animate attributeName="y" values="450;442;450" dur="5s" begin="2.2s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g clip-path="url(#roleclip)">
+      <text class="m" x="1920" y="585" text-anchor="middle" font-size="84" font-weight="700" letter-spacing="16" fill="#eafff2" filter="url(#glowsm)">Software Engineer</text>
+    </g>
+    <g clip-path="url(#taglineclip)">
+      <text class="m" x="1920" y="665" text-anchor="middle" font-size="60" letter-spacing="4" fill="#eafff2">Android Development / C++ / Native Systems</text>
+    </g>
+    <rect x="1920" y="700" width="0" height="5" fill="#eafff2" filter="url(#glowsm)">
+      <animate attributeName="x" values="1920;840" begin="4.5s" dur="1.4s" calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+      <animate attributeName="width" values="0;2160" begin="4.5s" dur="1.4s" calcMode="spline" keySplines="0.2 0.7 0.2 1" keyTimes="0;1" fill="freeze"/>
+    </rect>
+    <g mask="url(#chipMask)">
+      <g transform="translate(0 740)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-948 0" dur="32s" repeatCount="indefinite"/>
+
+          <!-- Android -->
+          <rect x="170" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="208" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="232" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="504" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="542" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="566" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="811" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="849" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="873" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="1118" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1156" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1180" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="1452" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1490" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1514" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="1759" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1797" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1821" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="2066" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2104" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2128" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="2400" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2438" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2462" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="2707" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2745" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2769" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="3014" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3052" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3076" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="3348" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3386" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3410" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="3655" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3693" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3717" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <rect x="3962" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4000" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4024" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <rect x="4296" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4334" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4358" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <rect x="4603" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4641" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4665" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <rect x="4910" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4948" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4972" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+        </g>
+      </g>
+      <g transform="translate(0 880)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="-1222 0" to="0 0" dur="40s" repeatCount="indefinite"/>
+          <!-- Android -->
+          <rect x="170" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="208" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="232" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="504" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="542" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="566" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="811" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="849" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="873" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="1118" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1156" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1180" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="1452" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1490" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1514" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="1759" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="1797" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="1821" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="2066" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2104" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2128" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="2400" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2438" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2462" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="2707" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="2745" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="2769" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <!-- Android -->
+          <rect x="3014" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3052" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3076" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <!-- Native -->
+          <rect x="3348" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3386" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3410" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <!-- OpenCV -->
+          <rect x="3655" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="3693" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="3717" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+          <rect x="3962" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4000" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4024" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+
+          <rect x="4296" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#b388ff" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4334" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4358" y="59" font-size="42" letter-spacing="2" fill="#e6d9ff">Native</text>
+
+          <rect x="4603" y="0" width="277" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#5ffbf1" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4641" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4665" y="59" font-size="42" letter-spacing="2" fill="#cffffb">OpenCV</text>
+
+          <rect x="4910" y="0" width="304" height="92" rx="46" fill="#0a0018" fill-opacity="0.92" stroke="#ff4fd8" stroke-width="3" filter="url(#neonChip)"/>
+          <circle cx="4948" cy="46" r="8" fill="#5ffbf1" filter="url(#neonDot)"/>
+          <text class="m" x="4972" y="59" font-size="42" letter-spacing="2" fill="#ffd6fb">Android</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
